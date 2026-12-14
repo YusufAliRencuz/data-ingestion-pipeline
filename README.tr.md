@@ -1,10 +1,10 @@
-# modular-etl-pipeline
+# data-ingestion-pipeline
 
 [English](README.md) | **Türkçe**
 
 Python ile yazılmış modüler bir web veri toplama hattı (data ingestion pipeline). [mahfiegilmez.com](https://www.mahfiegilmez.com) üzerindeki blog yazılarını çeker, HTML'i yapılandırılmış kayıtlara dönüştürür ve JSON olarak saklar.
 
-Mevcut sürüm, temel ayrıştırma ve JSON çıktısıyla **Extract** (veri çekme) aşamasını kapsıyor. Hedef, projeyi bir veri ambarını besleyen uçtan uca bir ETL hattına dönüştürmek.
+Proje veri toplama (ingestion) aşamasını kapsar: veri çekme, temel ayrıştırma ve JSON olarak kayıt.
 
 ## Nasıl Çalışır?
 
@@ -22,7 +22,7 @@ network.py      parser.py          network.py            parser.py              
 ## Proje Yapısı
 
 ```text
-modular-etl-pipeline/
+data-ingestion-pipeline/
 ├── src/
 │   ├── config.py       # URL, CSS seçicileri, dosya yolları, istek ayarları
 │   ├── logger.py       # Konsol ve dosya loglaması
@@ -41,8 +41,8 @@ modular-etl-pipeline/
 Python 3 ve Git gereklidir.
 
 ```bash
-git clone https://github.com/YusufAliRencuz/modular-etl-pipeline.git
-cd modular-etl-pipeline
+git clone https://github.com/YusufAliRencuz/data-ingestion-pipeline.git
+cd data-ingestion-pipeline
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
