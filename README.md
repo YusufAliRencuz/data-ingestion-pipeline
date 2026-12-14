@@ -1,10 +1,10 @@
-# modular-etl-pipeline
+# data-ingestion-pipeline
 
 **English** | [Türkçe](README.tr.md)
 
 A modular web data ingestion pipeline written in Python. It extracts blog articles from [mahfiegilmez.com](https://www.mahfiegilmez.com), turns the HTML into structured records and stores them as JSON.
 
-The current version covers the **Extract** stage, with light parsing and JSON output. It is intended to grow into a full ETL pipeline feeding a data warehouse.
+The project covers data ingestion: extraction, light parsing and JSON storage.
 
 ## How It Works
 
@@ -22,7 +22,7 @@ Home page ──► Article links ──► Article pages ──► Parsed recor
 ## Project Structure
 
 ```text
-modular-etl-pipeline/
+data-ingestion-pipeline/
 ├── src/
 │   ├── config.py       # URLs, CSS selectors, paths, request settings
 │   ├── logger.py       # Console and file logging
@@ -41,8 +41,8 @@ The `data/` directory is created at runtime and is ignored by Git.
 You need Python 3 and Git.
 
 ```bash
-git clone https://github.com/YusufAliRencuz/modular-etl-pipeline.git
-cd modular-etl-pipeline
+git clone https://github.com/YusufAliRencuz/data-ingestion-pipeline.git
+cd data-ingestion-pipeline
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
