@@ -9,7 +9,7 @@ from src.logger import logger
 
 def main():
     try:
-        logger.debug("ETL process is starting.")
+        logger.debug("Data ingestion process is starting.")
         home_html = fetch_html(BASE_URL)
         if not home_html:
             logger.critical("Base url is not accessible. Process has been STOPPED!")
