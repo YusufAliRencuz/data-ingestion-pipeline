@@ -3,6 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "modular-etl-pipeline"
+name = "data-ingestion-pipeline"
 version = "0.1.0"
-dependencies = []
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+]
